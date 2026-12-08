@@ -9,6 +9,9 @@ $grey-color:       #4d5b50;
 $grey-color-light: #c5d1c0;
 $grey-color-dark:  #2f3b32;
 
+$base-line-height: 1.7;
+$base-font-family: Charter, "Iowan Old Style", Georgia, "Noto Serif", serif;
+
 @import "{{ site.theme }}";
 
 // Optional extras
