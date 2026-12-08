@@ -1,0 +1,21 @@
+@charset "utf-8";
+
+// Light sage skin. Set the colors first, then let "classic" apply them.
+$lm-brand-color:           #4d5b50;
+$lm-brand-color-light:     #c5d1c0;
+$lm-brand-color-dark:      #2f3b32;
+
+$lm-heading-color:         #1f2b22;
+$lm-text-color:            #1f2b22;
+$lm-background-color:      #e3eadc;
+$lm-code-background-color: #d8e1d0;
+
+$lm-link-base-color:       #2f5236; // 7.17:1 on the background
+
+$lm-border-color-01:       #c5d1c0;
+
+$lm-table-zebra-color:     #dae3d3;
+$lm-table-header-bg-color: #d1dbca;
+$lm-table-header-border:   #c5d1c0;
+
+@import "minima/skins/classic";

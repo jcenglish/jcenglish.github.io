@@ -22,9 +22,15 @@ domain: jcenglish.github.io # if you want to force HTTPS, specify the domain wit
 url: https://jcenglish.github.io # the base hostname and protocol for your site, e.g. http://example.com
 
 # Build settings
-theme: minima
+# Minima 3 is not released as a gem, so load it from GitHub at a fixed commit.
+remote_theme: jekyll/minima@4de322363fca5927e6f4012cb94f6dad69ab5e6c
+minima:
+  # classic, dark, auto, solarized, solarized-light, solarized-dark
+  skin: solarized
 plugins:
+  - jekyll-remote-theme
   - jekyll-feed
+  - jekyll-seo-tag
 
 # Exclude from processing.
 # The following items will not be processed, by default.
