@@ -1,0 +1,20 @@
+---
+---
+
+// Override Minima's variables before importing it
+$background-color: #e3eadc;
+$text-color:       #1f2b22;
+$brand-color:      #2f5236;   // links: 7.17:1
+$grey-color:       #4d5b50;
+$grey-color-light: #c5d1c0;
+$grey-color-dark:  #2f3b32;
+
+@import "{{ site.theme }}";
+
+// Optional extras
+.site-header {
+  border-top-color: $brand-color;
+}
+.site-footer {
+  border-top-color: $grey-color-light;
+}
